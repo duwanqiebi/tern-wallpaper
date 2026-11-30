@@ -1,0 +1,7 @@
+schema = 1
+id = "tern-wallpaper"
+name = "Tern Wallpaper"
+version = "0.2.0"
+description = "Choose a local wallpaper and set its transparency"
+window = "window.luau"
+styles = ["wallpaper.css"]

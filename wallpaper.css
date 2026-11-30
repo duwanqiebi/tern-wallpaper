@@ -1,0 +1,14 @@
+:root {
+  --wallpaper-image: url(images/background.svg);
+  --wallpaper-shade: rgb(from var(--tv-bg) r g b / 75%);
+  --wallpaper-size: cover;
+  --wallpaper-position: center;
+}
+
+/* The shell selector comes from Tern 0.9.39 and is private to Tern. */
+.tn-pane:not(.file) > .tn-body > .tv {
+  background-image: linear-gradient(var(--wallpaper-shade), var(--wallpaper-shade)), var(--wallpaper-image);
+  background-size: 100% 100%, var(--wallpaper-size);
+  background-position: center, var(--wallpaper-position);
+  background-repeat: no-repeat;
+}
